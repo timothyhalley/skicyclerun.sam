@@ -15,7 +15,7 @@ Metadata:
 Globals:
   Function:
     Timeout: 3
-    Runtime: nodejs22.x
+    Runtime: nodejs26.x
     MemorySize: 3008
     Environment:
       Variables:
